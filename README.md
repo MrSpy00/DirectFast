@@ -1,6 +1,11 @@
 # DirectFast
 
-## TR
+<a href="#tr"><img src="assets/flags/flag_tr.svg" alt="Türkçe" width="22" height="15" valign="middle" /> <strong>Türkçe</strong></a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="#en"><img src="assets/flags/flag_gb.svg" alt="English" width="22" height="15" valign="middle" /> <strong>English</strong></a>
+
+<a id="tr"></a>
+## <img src="assets/flags/flag_tr.svg" alt="Türkçe" width="28" height="19" valign="middle" /> TR
 
 Mevcut sürüm: **v1.0.0**
 
@@ -282,7 +287,8 @@ Flutter ile ❤️ yapıldı
 
 ---
 
-## EN
+<a id="en"></a>
+## <img src="assets/flags/flag_gb.svg" alt="English" width="28" height="19" valign="middle" /> EN
 
 Current release: **v1.0.0**
 
