@@ -62,3 +62,10 @@ analyze_report*.txt
 nul
 tmpclaude*
 **/tmpclaude-*/
+
+# Added by repository hygiene pass
+node_modules/
+__pycache__/
+dist/
+coverage/
+Thumbs.db
